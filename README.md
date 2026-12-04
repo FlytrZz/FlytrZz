@@ -23,7 +23,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=30363d" width="100%">
 
 <!-- Stack -->
-<h3 align="center">🛠️ Tecnologias</h3>
+<h3 align="center">🛠️👨‍💻 Tecnologias</h3>
 
 <p align="center">
   <img height="45" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
